@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ADB 工具箱</string>
+    <string name="app_name_short">ADBTools</string>
+
+    <!-- 连接 -->
+    <string name="tab_connect">连接</string>
+    <string name="tab_tools">工具</string>
+    <string name="tab_device">设备</string>
+    <string name="connect_wifi">无线连接</string>
+    <string name="connect_pair">配对新设备 (Android 11+)</string>
+    <string name="connect_otg">OTG 连接</string>
+    <string name="connect_scan">扫描局域网设备</string>
+    <string name="connect_restart_adb">重启 ADB 服务</string>
+    <string name="hint_ip">请输入IP地址或使用OTG连接</string>
+    <string name="hint_pair_ip">输入 IP 地址:端口 (例如 192.168.1.100:5555)</string>
+    <string name="hint_pair_code">输入配对码 (6 位)</string>
+    <string name="btn_connect">连接</string>
+    <string name="btn_pair">配对</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_connecting">正在连接…</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="no_device">未连接到任何设备</string>
+    <string name="allow_debug_tip">如设备显示\"是否允许调试\"对话框，请允许</string>
+
+    <!-- 工具 -->
+    <string name="tool_app_manager">应用管理</string>
+    <string name="tool_file_manager">文件管理</string>
+    <string name="tool_device_info">设备信息</string>
+    <string name="tool_terminal">Shell 终端</string>
+    <string name="tool_process">进程管理</string>
+    <string name="tool_screenshot">截取屏幕</string>
+    <string name="tool_change_dpi">修改屏幕 DPI</string>
+    <string name="tool_reboot">高级重启</string>
+    <string name="tool_activate">应用激活</string>
+    <string name="tool_screencast">投屏与遥控</string>
+    <string name="tool_keep_awake">保持设备唤醒</string>
+
+    <!-- 应用管理 -->
+    <string name="install_apk">安装 APK</string>
+    <string name="uninstall">卸载</string>
+    <string name="enable">启用</string>
+    <string name="disable">停用</string>
+    <string name="force_stop">强制停止</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="clear_data">清除数据</string>
+    <string name="app_details">应用详情</string>
+    <string name="launch_app">在设备上启动</string>
+    <string name="show_system_apps">显示系统应用</string>
+    <string name="show_third_party">显示第三方应用</string>
+    <string name="show_disabled">显示已禁用应用</string>
+    <string name="sort_by_name">按名称排序</string>
+    <string name="sort_by_package">按包名排序</string>
+    <string name="sort_by_size">按大小排序</string>
+    <string name="refresh">刷新</string>
+    <string name="search">搜索</string>
+
+    <!-- 文件管理 -->
+    <string name="new_file">新建文件</string>
+    <string name="new_folder">新建文件夹</string>
+    <string name="rename">重命名</string>
+    <string name="delete">删除</string>
+    <string name="copy">复制</string>
+    <string name="move">移动</string>
+    <string name="upload">从本地上传</string>
+    <string name="download">下载</string>
+    <string name="show_hidden">显示隐藏文件</string>
+    <string name="back_sdcard">返回 sdcard 目录</string>
+    <string name="parent_dir">返回上一级</string>
+
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="confirm">确认</string>
+    <string name="error">错误</string>
+    <string name="success">成功</string>
+    <string name="tip">提示</string>
+    <string name="loading">加载中…</string>
+    <string name="operation_done">操作完成</string>
+    <string name="operation_failed">操作失败</string>
+    <string name="not_connected">请先连接设备</string>
+    <string name="settings">设置</string>
+    <string name="about">关于</string>
+
+    <!-- 终端 -->
+    <string name="请输入命令">请输入命令</string>
+    <string name="运行">运行</string>
+    <string name="清空输出">清空输出</string>
+
+    <!-- 扫描 -->
+    <string name="scan_tip">点击选择设备，然后点「连接」</string>
+    <string name="scanning">正在扫描局域网中的设备…</string>
+    <string name="no_adb_found">未扫描到adb设备</string>
+    <string name="trust_tip">请先在设备上点「信任/允许调试」</string>
+    <string name="more">更多</string>
+
+    <!-- 已连接主页标签 -->
+    <string name="tab_apps">应用</string>
+    <string name="tab_files">文件</string>
+    <string name="tab_info">信息</string>
+    <string name="tab_more">更多</string>
+</resources>

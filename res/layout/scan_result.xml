@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="12dp">
+
+    <TextView android:id="@+id/scanHint" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="@string/scan_tip"
+        android:textSize="13sp" android:textColor="@color/text_secondary"
+        android:paddingBottom="8dp" />
+
+    <ListView android:id="@+id/scanList" android:layout_width="match_parent"
+        android:layout_height="260dp" android:choiceMode="singleChoice"
+        android:divider="@color/divider" android:dividerHeight="1dp" />
+
+    <TextView android:id="@+id/scanEmpty" android:layout_width="match_parent"
+        android:layout_height="260dp" android:gravity="center"
+        android:text="@string/no_device" android:textColor="@color/text_secondary"
+        android:visibility="gone" />
+</LinearLayout>

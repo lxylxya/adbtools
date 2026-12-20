@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:minHeight="560dp">
+
+        <android.widget.Toolbar android:id="@+id/toolbar"
+            android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize"
+            android:background="@color/surface" />
+
+        <!-- 图标（可选显示） -->
+        <ImageView android:id="@+id/logo" android:layout_width="72dp"
+            android:layout_height="72dp" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="72dp" android:src="@mipmap/ic_launcher"
+            android:contentDescription="@string/app_name" />
+
+        <!-- IP 输入框：时钟图标 + 输入 + 搜索图标 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="@color/surface" android:paddingTop="2dp" android:paddingBottom="2dp"
+            android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:layout_marginTop="28dp" android:layout_marginStart="18dp" android:layout_marginEnd="18dp">
+            <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                android:src="@android:drawable/ic_menu_recent_history"
+                android:tint="#FFC107" android:contentDescription="" />
+            <EditText android:id="@+id/ipInput" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1"
+                android:hint="@string/hint_ip" android:inputType="text"
+                android:background="@null" android:padding="8dp"
+                android:singleLine="true" android:textSize="15sp" />
+            <ImageButton android:id="@+id/btnScan" android:layout_width="32dp"
+                android:layout_height="32dp" android:background="?android:attr/selectableItemBackground"
+                android:src="@android:drawable/ic_menu_search"
+                android:tint="#FF03A9F4" android:contentDescription="@string/connect_scan" />
+        </LinearLayout>
+
+        <!-- 连接按钮 -->
+        <Button android:id="@+id/btnConnect" android:layout_width="match_parent"
+            android:layout_height="56dp" android:text="@string/btn_connect"
+            android:layout_marginTop="20dp" android:layout_marginStart="18dp"
+            android:layout_marginEnd="18dp" android:textSize="16sp" />
+
+        <!-- 状态提示 -->
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:gravity="center"
+            android:text="@string/no_device" android:textSize="14sp"
+            android:textColor="@color/primary" android:layout_marginTop="20dp" />
+
+        <!-- 扫描结果：一行一个设备 -->
+        <ListView android:id="@+id/deviceList" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
+            android:divider="@null" android:listSelector="@android:color/transparent"
+            android:choiceMode="singleChoice" />
+    </LinearLayout>
+</ScrollView>

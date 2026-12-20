@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg">
+
+    <android.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize"
+        android:background="@color/surface" />
+
+    <!-- 顶部标签栏（对应原 App 的 TabLayout）-->
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/surface" android:scrollbars="none">
+        <LinearLayout android:id="@+id/tabs" android:layout_width="wrap_content"
+            android:layout_height="44dp" android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <!-- 页面内容区（对应原 App 的 ViewPager）-->
+    <FrameLayout android:id="@+id/pageContainer" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1">
+
+        <!-- 功能网格页 -->
+        <GridView android:id="@+id/toolGrid" android:layout_width="match_parent"
+            android:layout_height="match_parent" android:numColumns="3"
+            android:verticalSpacing="8dp" android:horizontalSpacing="8dp"
+            android:padding="12dp" android:gravity="center" />
+
+        <!-- 底部操作栏（对应原 App 的下载/复制/剪切/更多）-->
+        <LinearLayout android:id="@+id/bottomBar" android:layout_width="match_parent"
+            android:layout_height="64dp" android:layout_gravity="bottom"
+            android:orientation="horizontal" android:background="@color/surface"
+            android:visibility="gone" android:paddingStart="16dp" android:paddingEnd="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_save" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/download" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_manage" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/copy" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_edit" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/move" android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp"
+                    android:src="@android:drawable/ic_menu_more" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/more" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
